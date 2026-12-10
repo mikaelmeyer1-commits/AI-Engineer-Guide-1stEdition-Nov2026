@@ -20,4 +20,6 @@ The book is in production and has not been published yet. This page opens with t
 
 ## Errata
 
-*None yet — the edition has not been published.*
+### Chapter 20 — Databricks certifications
+
+**CERT-21(a) — Databricks Certified Machine Learning Associate.** The book states that the examination contains 48 scored questions. Under Databricks' transition guide — updated 10 November 2026 and in force from 9 December 2026 — the scored-question count is now **45**. One caution for readers checking for themselves: Databricks' web page for this certification may still display 48; the transition guide governs. The book's text has been corrected, and the correction will appear in the next edition; until then, this entry is the correction of record. *Source: Databricks certification transition guide, checked 9 December 2026.*
