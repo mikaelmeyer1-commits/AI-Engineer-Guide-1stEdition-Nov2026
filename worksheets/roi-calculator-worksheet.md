@@ -1,12 +1,12 @@
 # Education ROI Worksheet (Appendix E)
 
-*Blank template from* How to Become an AI Engineer *(First Edition) by Mikaël Meyer, MSc. — posted on the book's online companion for the reader's personal use (see the book's copyright page).*
+*Blank template from* How to Become an AI Engineer *(First Edition) by Mikaël Meyer, BBA, MSc. — posted on the book's online companion for the reader's personal use (see the book's copyright page).*
 
 ## Inputs — every figure carries its source and date
 
 | # | Item | Your figure | Source & date | How to fill it |
 |---|---|---|---|---|
-| 1 | Tuition or course fees | | | The verified figure from Appendix A / the directory chapters, on its printed basis (see "Verified cost bases" below) — or your own figure from the provider's current official fee schedule or checkout page, dated |
+| 1 | Tuition or course fees | | | The verified figure from Appendix A / the directory chapters, on its printed basis (see "Verified cost bases" in Appendix E of the book) — or your own figure from the provider's current official fee schedule or checkout page, dated |
 | 2 | Examination fees | | | Sum of the official list fees for the examinations you plan, per attempt, multiplied by the attempts you budget (retakes included). Verified fees are in Appendix B |
 | 3 | Software, cloud, laboratory | | | Your estimate, checked against provider pricing pages |
 | 4 | Books and materials | | | Your figure, from syllabi and your equipment inventory |
@@ -23,7 +23,7 @@
 *Build these as a "Calculation" block. In spreadsheet terms, each formula is a single cell referencing the Inputs block.*
 
 1. **Subscription pathway cost** = months actually taken × your regional checkout price for one month. (There is no other honest form: a subscription has no fixed total. See ON-01, ON-02, ON-05 in Appendix A.)
-2. **Per-credit programme cost** = per-credit-hour rate × number of credits + (number of semesters × per-semester fee). UN-01's online learning fee is verified for Fall 2026 (USD 212 under 4 credit hours; USD 531 at 4 or more — see "Verified cost bases" below). For a future term, where the fee amount may have changed, enter it as a variable (call it **F**), obtain the current amount from the institution's official fee page before deciding, and never let a scenario built on F present itself as a published price.
+2. **Per-credit programme cost** = per-credit-hour rate × number of credits + (number of semesters × per-semester fee). UN-01's online learning fee is verified for Fall 2026 (USD 212 under 4 credit hours; USD 531 at 4 or more — see "Verified cost bases" in Appendix E of the book). For a future term, where the fee amount may have changed, enter it as a variable (call it **F**), obtain the current amount from the institution's official fee page before deciding, and never let a scenario built on F present itself as a published price.
 3. **Rate-schedule programme cost** = the sum of the actual term-by-term charges at your planned enrolment pattern. A quarterly or annual rate is never multiplied into a programme total the institution does not publish (UN-04's schedule; UN-05's annual rate).
 4. **Total cash cost** = inputs 1 + 2 + 3 + 4 + 11.
 5. **Lost income** = (reduction in working hours, as a fraction of full-time) × current salary × duration in years. Zero for part-time study at unchanged hours.

@@ -1,8 +1,8 @@
 # Portfolio Project Checklist (Appendix K)
 
-*Blank template from* How to Become an AI Engineer *(First Edition) by Mikaël Meyer, MSc. — posted on the book's online companion for the reader's personal use (see the book's copyright page).*
+*Blank template from* How to Become an AI Engineer *(First Edition) by Mikaël Meyer, BBA, MSc. — posted on the book's online companion for the reader's personal use (see the book's copyright page).*
 
-This appendix is Chapter 23 in checklist form: the three principal projects, the variations, and the presentation standards, reduced to the boxes a finished project must be able to tick. Work a project down its list in order — the order is the chapter's: problem, architecture, implementation, evaluation, security, deployment, documentation, and how you will talk about it.
+This checklist is Chapter 23 in checklist form: the three principal projects, the variations, and the presentation standards, reduced to the boxes a finished project must be able to tick. Work a project down its list in order — the order is the chapter's: problem, architecture, implementation, evaluation, security, deployment, documentation, and how you will talk about it.
 
 One sentence of Chapter 23 governs everything below, and it is repeated here so the checklists cannot be misread as a promise: **a strong portfolio does not guarantee a job, an interview, or an offer.** Hiring depends on timing, budgets, teams, and factors no candidate controls. What a checked-off portfolio does is remove the avoidable reason for rejection — the reviewer who cannot tell what you built, why, and whether it worked.
 

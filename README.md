@@ -2,13 +2,13 @@
 
 **First Edition (2026–2027)**
 *A Practical Guide to Degrees, Online Programmes, and Certifications, Compared by Cost, Time, Prerequisites, and Career Fit.*
-**Author: Mikaël Meyer, MSc.** — Field-Tested IT Guides
+**Author: Mikaël Meyer, BBA, MSc.** — Field-Tested IT Guides
 
 Welcome to the online companion for *How to Become an AI Engineer*. This repository is the book's errata and update desk: the place where corrections to the printed text are posted, and where the major changes that overtake the book's facts after publication — a programme that closes, a fee that moves, a certification that launches or retires — are recorded against the official sources.
 
 It is maintained for at least the first year after publication, and kept afterwards as the standing record of the edition.
 
-> **Buy the book:** Amazon listing link will be added at publication.
+> **Status — December 2026:** the final edition was produced on 10 December 2026 and its Amazon KDP submission is in preparation. The Amazon listing link will be added here at publication. From publication on, this companion documents post-publication changes and errors.
 
 ## About the book
 
@@ -19,7 +19,7 @@ It is maintained for at least the first year after publication, and kept afterwa
 - **25 chapters** in seven parts — the work itself, the skills it takes, the employment market as official statistics describe it, online learning, degrees, certifications, and getting hired
 - **Directories of verified entries** — online programmes, university programmes, and certifications, each with its prerequisites, cost basis, duration, and credential
 - **A method, not just a list** — how to build a true total cost (Chapter 7 and Appendix E), how to evaluate a programme (Chapter 17), and how to judge a certification's value (Chapter 22)
-- **12 appendices** — the master directories, a decision tree and learning plans, an ROI calculator, a competency matrix, a glossary, the full verification methodology, the official sources, and a register of retired credentials
+- **12 appendices** — the master directories, a decision tree and learning plans, an ROI calculator, a competency matrix, a glossary, the full verification methodology, the official sources, a register of retired credentials, a portfolio project checklist, and a guide to this companion
 
 ## What's in this repository
 

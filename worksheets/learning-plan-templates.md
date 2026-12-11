@@ -1,6 +1,6 @@
 # Learning Plan Templates — 6, 12, and 24 Months (Appendix D)
 
-*Blank template from* How to Become an AI Engineer *(First Edition) by Mikaël Meyer, MSc. — posted on the book's online companion for the reader's personal use (see the book's copyright page).*
+*Blank template from* How to Become an AI Engineer *(First Edition) by Mikaël Meyer, BBA, MSc. — posted on the book's online companion for the reader's personal use (see the book's copyright page).*
 
 ## Your plan
 
@@ -12,7 +12,7 @@
 | Template chosen (6 / 12 / 24 months) | |
 | Persona (Chapter 5) | |
 
-This appendix reproduces Chapter 8's three plan templates in full, as reference tables. It contains no new content. The templates are structures, not syllabi: each phase names the kind of work and the evidence that closes it, and the reader fills in topics, tools, and depth from the audit grades of Chapter 8's self-assessment method and the directory chapters. Two inputs must be set before any template is used, exactly as Chapter 8 requires: **your planned weekly study hours**, and **your current audit grades** (Chapter 2's competency matrix, graded by evidence using Chapter 8's self-audit method). Phases stretch with the hours available; a phase ends when its milestone evidence exists, not when a calendar page turns.
+This template reproduces Chapter 8's three plan templates in full, as reference tables. It contains no new content. The templates are structures, not syllabi: each phase names the kind of work and the evidence that closes it, and the reader fills in topics, tools, and depth from the audit grades of Chapter 8's self-assessment method and the directory chapters. Two inputs must be set before any template is used, exactly as Chapter 8 requires: **your planned weekly study hours**, and **your current audit grades** (Chapter 2's competency matrix, graded by evidence using Chapter 8's self-audit method). Phases stretch with the hours available; a phase ends when its milestone evidence exists, not when a calendar page turns.
 
 One rule governs every template, and it is structural, not decorative: **project work never disappears, and certification entries always sit after the hands-on phases they certify.** No phase may depend on a credential whose lifecycle status (Chapter 22: *Available / Being replaced / Not yet GA / No longer available*) has not been checked at the moment of planning — and checked again before anything is booked.
 
