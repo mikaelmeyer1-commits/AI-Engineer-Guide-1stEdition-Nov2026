@@ -16,7 +16,7 @@ Nothing is posted here on the strength of a secondary source alone. If you belie
 
 ## Status — December 2026
 
-The final edition was produced on 10 December 2026 and its Amazon KDP submission is in preparation. No errata against the printed edition are listed yet. The single entry below is not an erratum: it records a change that was incorporated into the book before publication, kept here so that readers checking the provider's page are not misled by it.
+The First Edition was published on 12 December 2026 (Amazon: https://www.amazon.ca/dp/B0HVR2NK93). No errata against the published edition are listed yet. The single entry below is not an erratum: it records a change that was incorporated into the book before publication, kept here so that readers checking the provider's page are not misled by it.
 
 ## Errata
 

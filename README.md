@@ -6,9 +6,16 @@
 
 Welcome to the online companion for *How to Become an AI Engineer*. This repository is the book's errata and update desk: the place where corrections to the printed text are posted, and where the major changes that overtake the book's facts after publication — a programme that closes, a fee that moves, a certification that launches or retires — are recorded against the official sources.
 
-It is maintained for at least the first year after publication, and kept afterwards as the standing record of the edition.
+It is maintained until 12 December 2027 — one year after publication — and kept afterwards as the standing record of the edition.
 
-> **Status — December 2026:** the final edition was produced on 10 December 2026 and its Amazon KDP submission is in preparation. The Amazon listing link will be added here at publication. From publication on, this companion documents post-publication changes and errors.
+## Get the book
+
+*How to Become an AI Engineer* was published on **12 December 2026** and is available on Amazon in Kindle, paperback and hardcover formats:
+
+- **Amazon.ca (Canada):** https://www.amazon.ca/dp/B0HVR2NK93
+- **Amazon.com (United States):** https://www.amazon.com/dp/B0HVR2NK93
+
+> **Status — Published, December 2026:** the First Edition was published on 12 December 2026. This companion now documents post-publication changes and errors.
 
 ## About the book
 
