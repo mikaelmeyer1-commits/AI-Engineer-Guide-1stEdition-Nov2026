@@ -1,6 +1,6 @@
 # How to Become an AI Engineer — Online Companion
 
-**First Edition (2026–2027)**
+**First Edition, December 2026**
 *A Practical Guide to Degrees, Online Programmes, and Certifications, Compared by Cost, Time, Prerequisites, and Career Fit.*
 **Author: Mikaël Meyer, BBA, MSc.** — Field-Tested IT Guides
 
@@ -14,6 +14,7 @@ It is maintained until 12 December 2027 — one year after publication — and k
 
 - **Amazon.ca (Canada):** https://www.amazon.ca/dp/B0HVR2NK93
 - **Amazon.com (United States):** https://www.amazon.com/dp/B0HVR2NK93
+- **Amazon.co.uk (United Kingdom):** https://www.amazon.co.uk/dp/B0HVR2NK93
 
 > **Status — Published, December 2026:** the First Edition was published on 12 December 2026. This companion now documents post-publication changes and errors.
 

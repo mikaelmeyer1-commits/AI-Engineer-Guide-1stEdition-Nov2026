@@ -1,6 +1,6 @@
 # Major Updates Since Publication
 
-**Book:** *How to Become an AI Engineer*, First Edition (2026–2027), by Mikaël Meyer, BBA, MSc.
+**Book:** *How to Become an AI Engineer*, First Edition, December 2026, by Mikaël Meyer, BBA, MSc.
 
 The book's directory entries were verified against the providers' official pages at the edition's verification lock, and each entry states its basis and its check date. Education and certification markets move, though: this page records the **major** changes that overtake facts in the book after publication — a certification launched or retired, a programme opened or closed, a published fee changed, an exam's format or validity revised.
 

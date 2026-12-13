@@ -1,6 +1,6 @@
 # Errata & Confirmed Corrections
 
-**Book:** *How to Become an AI Engineer*, First Edition (2026–2027), by Mikaël Meyer, BBA, MSc.
+**Book:** *How to Become an AI Engineer*, First Edition, December 2026, by Mikaël Meyer, BBA, MSc.
 
 This page lists corrections to the printed text: anything in the book that turns out to be wrong, unclear, or misstated. Changes that merely overtook the book after publication — a fee that moved, a programme that closed, a certification that launched — are not errata; they are recorded in `CHANGELOG.md`.
 
