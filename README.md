@@ -36,7 +36,7 @@ It is maintained until 12 December 2027 — one year after publication — and k
 | `README.md` | This page |
 | `errata.md` | Corrections to the printed text, by chapter — what the book says, and what the verified fact is |
 | `CHANGELOG.md` | Major post-publication changes that overtake facts in the book (launches, retirements, closures, fee changes), each checked against the provider's official source |
-| `worksheets/` | Blank copies of the book's working templates, for your personal use: the learning plans (Appendix D), the ROI worksheet (Appendix E, as a page and as a spreadsheet file), and the portfolio project checklist (Appendix K) |
+| `worksheets/` | Blank copies of the book's working templates, for your personal use, each as a Markdown page and an Excel workbook (`.xlsx`): the learning plans (Appendix D), the ROI worksheet (Appendix E — also as `.csv`; the Excel version carries the live formulas), and the portfolio project checklist (Appendix K) |
 | Issues | The reader error-report channel — see below |
 
 ## How to report an error
